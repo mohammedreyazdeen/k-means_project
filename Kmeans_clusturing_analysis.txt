@@ -1,0 +1,10 @@
+K-Means Technical Analysis1.
+Inertia Comparison:Custom NumPy 
+Implementation Inertia: 948.8903
+Scikit-learn Implementation Inertia: 948.8903O
+bservation: The inertia scores for both the custom implementation and the scikit-learn library are identical.
+ This confirms that the custom K-Means class using only NumPy is mathematically accurate and functions correctly as per the requirements.
+2. Convergence Behavior:The algorithm successfully converged to the final centroids.
+Convergence was achieved when the centroids no longer changed their positions between iterations, indicating that the within-cluster sum of squares (WCSS) was minimized for the chosen $K=4$.
+3. Initialization Sensitivity:Since the centroids are initializedrandomly from the dataset, the number of iterations required for convergence may vary slightly between runs.
+However, in this specific test, the model consistently partitioned the 500 data points into 4 distinct clusters, matching the synthetic data generation parameters.
